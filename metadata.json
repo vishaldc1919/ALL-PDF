@@ -1,0 +1,6 @@
+{
+  "name": "Folio PDF",
+  "description": "A fast, private, local-only PDF reader and desktop workspace built for Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,41 @@
+appId: com.vishaldc.pdfe
+productName: VISHALDC_PDFE
+copyright: Developed by VISHAL_DC
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+
+asar: true
+
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: "${productName}-Setup-${version}.${ext}"
+
+fileAssociations:
+  - ext: pdf
+    name: PDF Document
+    description: Portable Document Format (.pdf)
+    role: Editor
+    icon: build/icon.ico
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: VISHALDC_PDFE
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  deleteAppDataOnUninstall: false
